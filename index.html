@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Tech book club</title>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <a class="logo" href="/" aria-label="Tech book club home">
+        <img src="/assets/images/logo.svg" alt="Tech book club" width="193" height="36">
+      </a>
+
+      <div class="hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">Join the ultimate tech book club</h1>
+          <p class="hero__text">
+            Turn your reading time into learning time with fellow tech enthusiasts.
+            Get curated recommendations, join vibrant discussions, and level up your
+            skills one chapter at a time.
+          </p>
+          <a class="btn btn--dark" href="#membership">
+            Review membership options
+            <img src="/assets/images/icon-arrow-down.svg" alt="" width="24" height="25">
+          </a>
+          <div class="social-proof">
+            <img src="/assets/images/image-avatars.webp" alt="" width="110" height="40">
+            <div>
+              <div class="stars" role="img" aria-label="5 out of 5 stars">
+                <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+                <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+                <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+                <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+                <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+              </div>
+              <p>200+ developers joined already</p>
+            </div>
+          </div>
+        </div>
+
+        <picture class="hero__image">
+          <source media="(min-width: 1200px)" srcset="/assets/images/image-hero-desktop.webp">
+          <source media="(min-width: 768px)" srcset="/assets/images/image-hero-tablet.webp">
+          <img src="/assets/images/image-hero-mobile.webp" alt="Four people reading books together around a table" width="686" height="744">
+        </picture>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="split container">
+      <picture class="split__image">
+        <source media="(min-width: 1200px)" srcset="/assets/images/image-read-together-desktop.webp">
+        <source media="(min-width: 768px)" srcset="/assets/images/image-read-together-tablet.webp">
+        <img src="/assets/images/image-read-together-mobile.webp" alt="People reading books together in a cafe" width="686" height="638">
+      </picture>
+      <div class="split__content">
+        <h2>Read together, grow together</h2>
+        <ul class="checklist">
+          <li>Monthly curated tech reads selected by industry experts</li>
+          <li>Virtual and in-person meetups for deep-dive discussions</li>
+          <li>Early access to new tech book releases</li>
+          <li>Author Q&amp;A sessions with tech thought leaders</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="split split--reverse container">
+      <div class="split__content">
+        <h2>Not your average book club</h2>
+        <p>
+          Connect with a community that speaks your language - from Python to TypeScript and
+          everything in between. Our discussions blend technical depth with practical applications.
+        </p>
+      </div>
+      <div class="split__media">
+        <picture class="split__image">
+          <source media="(min-width: 1200px)" srcset="/assets/images/image-not-average-desktop.webp">
+          <source media="(min-width: 768px)" srcset="/assets/images/image-not-average-tablet.webp">
+          <img src="/assets/images/image-not-average-mobile.webp" alt="Three people having a discussion about books" width="686" height="638">
+        </picture>
+        <img class="tech-logos" src="/assets/images/logos-tech.svg" alt="" width="120" height="138">
+      </div>
+    </section>
+
+    <section class="journey container">
+      <h2>Your tech reading journey</h2>
+      <ol class="journey__steps">
+        <li><span class="step-num">1</span><p>Choose your membership tier</p></li>
+        <li><span class="step-num">2</span><p>Get your monthly book selection</p></li>
+        <li><span class="step-num">3</span><p>Join our discussion forums</p></li>
+        <li><span class="step-num">4</span><p>Attend exclusive meetups</p></li>
+      </ol>
+    </section>
+
+    <section class="membership container" id="membership">
+      <h2>Membership options</h2>
+      <div class="plans">
+        <article class="plan plan--tinted">
+          <h3>Starter</h3>
+          <p class="plan__price">$19/month</p>
+          <ul class="checklist checklist--small">
+            <li>1 book/month</li>
+            <li>Online forums</li>
+          </ul>
+          <a class="btn btn--light" href="#">Subscribe now</a>
+        </article>
+        <article class="plan plan--tinted">
+          <h3>Pro</h3>
+          <p class="plan__price">$29/month</p>
+          <ul class="checklist checklist--small">
+            <li>2 books/month</li>
+            <li>Virtual meetups</li>
+          </ul>
+          <a class="btn btn--light" href="#">Subscribe now</a>
+        </article>
+        <article class="plan">
+          <h3>Enterprise</h3>
+          <p class="plan__price">Custom</p>
+          <ul class="checklist checklist--small">
+            <li>Team access</li>
+            <li>Private sessions</li>
+          </ul>
+          <a class="btn btn--light" href="#">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonial container">
+      <div class="stars stars--large" role="img" aria-label="5 out of 5 stars">
+        <img src="/assets/images/icon-star.svg" alt="" width="24" height="25">
+        <img src="/assets/images/icon-star.svg" alt="" width="24" height="25">
+        <img src="/assets/images/icon-star.svg" alt="" width="24" height="25">
+        <img src="/assets/images/icon-star.svg" alt="" width="24" height="25">
+        <img src="/assets/images/icon-star.svg" alt="" width="24" height="25">
+      </div>
+      <figure>
+        <blockquote>
+          <p>"This book club transformed my technical reading from a solitary
+          activity into an enriching community experience. The discussions
+          are gold!"</p>
+        </blockquote>
+        <figcaption>Sarah Chen, Software Architect</figcaption>
+      </figure>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <h2>Ready to debug your reading list?</h2>
+        <a class="btn btn--outline-light" href="#membership">
+          Review membership options
+          <img src="/assets/images/icon-arrow-up.svg" alt="" width="24" height="25">
+        </a>
+        <div class="social-proof social-proof--dark">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+            <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+            <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+            <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+            <img src="/assets/images/icon-star.svg" alt="" width="12" height="12">
+          </div>
+          <p>200+ developers joined already</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2024 - Tech Book Club</p>
+      <ul class="socials">
+        <li><a href="#" aria-label="Bluesky"><img src="/assets/images/logo-bluesky.svg" alt="" width="22" height="23"></a></li>
+        <li><a href="#" aria-label="LinkedIn"><img src="/assets/images/logo-linkedin.svg" alt="" width="18" height="19"></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
