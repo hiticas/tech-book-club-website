@@ -1,5 +1,7 @@
 # Tech Book Club Landing Page
 
+**Live site: [https://tech-book-club-website.netlify.app/](https://tech-book-club-website.netlify.app/)**
+
 A responsive landing page for a fictional tech book club, built with **Vite**, semantic HTML and plain CSS. It is a solution to the [Frontend Mentor](https://www.frontendmentor.io) premium challenge *Tech book club landing page*.
 
 ![Full-page screenshot of the Tech Book Club landing page on desktop](./screenshots/desktop.png)
