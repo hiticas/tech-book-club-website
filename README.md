@@ -6,6 +6,17 @@ A responsive landing page for a fictional tech book club, built with **Vite**, s
 
 ![Full-page screenshot of the Tech Book Club landing page on desktop](./screenshots/desktop.png)
 
+## The challenge
+
+This project is my solution to the [Tech book club landing page](https://www.frontendmentor.io/challenges/tech-book-club-landing-page-fZQidjHU73) challenge on Frontend Mentor. It is a premium challenge rated **Junior** that tests HTML and CSS skills, and it comes with desktop, tablet and mobile designs.
+
+The goal is to build the landing page and match the design as closely as possible. Users should be able to:
+
+- View the optimal layout for the interface depending on their device's screen size
+- See hover and focus states for all interactive elements on the page
+
+Suggested extras from the challenge page, such as hover transitions and a toast message on "Subscribe now", are ideas for later improvements.
+
 ## Features
 
 - Responsive layout for mobile, tablet and desktop, with breakpoints at 768px and 1200px
@@ -55,4 +66,4 @@ npm run preview   # serve the production build locally
 
 ## Credits
 
-Challenge, design and assets by [Frontend Mentor](https://www.frontendmentor.io). The design files are not included in this repository.
+Challenge, design and assets by [Frontend Mentor](https://www.frontendmentor.io/challenges/tech-book-club-landing-page-fZQidjHU73). The design files are not included in this repository.
